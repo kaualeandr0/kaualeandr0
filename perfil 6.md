@@ -1,6 +1,6 @@
 <!-- Banner Vinland Saga (lembre-se de subir o arquivo como banner-vinland.jpg no repositório) -->
 <div align="center">
-  <img width="100%" src="./banner-vinland.jpg" alt="Banner Vinland Saga" style="border-radius: 8px;" />
+  <img width="100%" src="./BANNER%20VINLAND.jpg" alt="Banner Vinland Saga" style="border-radius: 8px;" />
 </div>
 
 <div align="center">
