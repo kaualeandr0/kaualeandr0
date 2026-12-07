@@ -47,9 +47,10 @@
       </ul>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="https://i.pinimg.com/originals/4e/3b/01/4e3b012b05bd6f400bc385057cb9e5dc.gifalt"="Lamine Yamal" width="100%" style="border-radius: 10px;" />" alt="Lamine Yamal" width="100%" style="border-radius: 10px;" />
-      <br/>
-      <sub><i>"Foco, treino e resultado em campo e no código."</i></sub>
+
+![Lamine Yamal](https://github.com/user-attachments/assets/)
+
+<sub><i>"Foco, treino e resultado em campo e no código."</i></sub>
     </td>
   </tr>
 </table>
