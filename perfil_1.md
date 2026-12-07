@@ -1,73 +1,35 @@
+
 <div align="center">
 
-  <sub><i>"Juro solenemente não fazer nada de bom..."</i> 👣📜</sub>
+  <!-- Banner animado estilo typing -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00F5D4&center=true&vCenter=true&width=600&lines=Fala%2C+eu+sou+o+Kau%C3%A3+Leandro!+%F0%9F%91%8B;Estudante+de+Inform%C3%A1tica+para+Internet+%F0%9F%92%BB;Criando+Sites+%26+Programando+Jogos+%F0%9F%8E%AE" alt="Typing SVG" />
 
-  # Kauã Leandro de Almeida
-  **Aprendiz de Feitiços Digitais • Estudante de Informática para Internet**
+  <br/>
 
-  <p>
-    <i>Focado em conjurar sites interativos e programar novos mundos nos jogos.</i> 🪄🎮
-  </p>
-
-  <!-- Imagem/GIF do Lamine Yamal (lembre-se de subir o arquivo yamal.gif no repositório) -->
-  <img src="./yamal.gif" alt="Lamine Yamal" width="280" style="border-radius: 10px;" />
+  <!-- GIF do Lamine Yamal (suba o arquivo como yamal.gif no repositório ou cole o link .gif direto) -->
+  <img src="./yamal.gif" alt="Lamine Yamal" width="300" style="border-radius: 12px;" />
 
   <br/><br/>
 
-  <!-- Badges de Contato -->
+  <!-- Botões de Contato -->
   <a href="mailto:kaua_l_almeida@estudante.sesisenai.org.br">
-    <img src="https://img.shields.io/badge/Coruja_Postal_(E--mail)-2B2D42?style=for-the-badge&logo=gmail&logoColor=D90429" alt="E-mail"/>
+    <img src="https://img.shields.io/badge/Mandar_E--mail-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5D4" alt="E-mail"/>
   </a>
   <a href="https://github.com/kaualeandr0" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F5D4" alt="GitHub"/>
   </a>
 
 </div>
 
 ---
 
-### 🐺 Mapa do Maroto (Sobre mim)
+### ⚡ Player Stats (Sobre mim)
 
-- 🏰 **Casa Atual:** Estudante de **Informática para Internet**.
-- 🪄 **Feitiços em Treinamento:** Desenvolvimento Web e criação de jogos.
-- ⚽ **Nos intervalos de Hogwarts:** Acompanhando futebol e jogando.
-- 🌕 **Objetivo:** Transformar linhas de código em experiências criativas — sem precisar de um Vira-Tempo.
-
----
-
-### 🧪 Poções & Encantamentos (Tecnologias)
-
-As ferramentas que já fazem parte do meu grimório de estudos:
-
-<div align="left">
-  <img src="https://img.shields.io/badge/HTML5-1A1B27?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1A1B27?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript_(Básico)-1A1B27?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Portugol-1A1B27?style=for-the-badge&logo=code&logoColor=7AA2F7" alt="Portugol" />
-  <img src="https://img.shields.io/badge/Git-1A1B27?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-</div>
-
----
-
-### 🗝️ Câmara dos Projetos
-
-| Artefato | Descrição | Acesso |
-| :--- | :--- | :---: |
-| **📚 Loja de Mangás** | Vitrine e catálogo web criado para explorar estrutura e estilo de páginas. | [Lumos (Ver Online)](https://kaualeandr0.github.io/lojaMangas/) |
-| **🌐 Portal Web** | Projeto prático aplicando fundamentos de navegação e desenvolvimento front-end. | [Lumos (Ver Online)](https://kaualeandr0.github.io/index.html/) |
-| **🎮 Projeto GTA-6** | Projeto colaborativo explorando ideias e mecânicas no universo dos games. | [Acessar Repositório](https://github.com/Thiago-Silva201/GTA-6) |
-
----
-
-### 🔮 Profecias & Estatísticas do GitHub
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=kaualeandr0&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&bg_color=16161e&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6&border_color=292e42"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaualeandr0&layout=compact&langs_count=6&theme=tokyonight&bg_color=16161e&title_color=7aa2f7&text_color=a9b1d6&border_color=292e42"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <sub><i>"Malfeito feito."</i> 🐾</sub>
-</div>
+```javascript
+const kaua = {
+  curso: "Informática para Internet",
+  focoAtual: ["Desenvolvimento Web", "Criação de Jogos"],
+  jogandoNoMomento: "Evoluindo em lógica e front-end",
+  hobby: "Futebol & Games ⚽🎮",
+  objetivo: "Transformar ideias da cabeça em código rodando na tela"
+};
